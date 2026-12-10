@@ -77,3 +77,99 @@ footer a {
     background-color: #e8f1fa;
     border-left: 4px solid #23466b;
 }
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Quiz button styling */
+button {
+    background-color: #23466b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #557da3;
+}
+
+/* Quiz controls */
+input[type="radio"] {
+    margin: 10px 5px;
+}
+
+/* Tablet screen sizes */
+@media screen and (max-width: 768px) {
+    main {
+        margin: 15px auto;
+        padding: 15px;
+    }
+
+    nav a {
+        padding: 12px 15px;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    section {
+        padding: 15px;
+    }
+}
+
+/* Mobile screen sizes */
+@media screen and (max-width: 480px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        padding: 10px;
+        border-bottom: 1px solid #555;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        margin: 10px auto;
+        padding: 10px;
+    }
+
+    section {
+        padding: 12px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 5px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
